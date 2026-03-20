@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cpd-tracker.example.com/sitemap.xml

@@ -1,0 +1,116 @@
+{
+  "currentVersion": "2026",
+  "lastUpdated": "2026-01-01",
+  "source": "HKICPA Statement 1.500 Continuing Professional Development",
+  "versions": {
+    "2026": {
+      "version": 3,
+      "effectiveFrom": "2026-01-01",
+      "cycle": {
+        "lengthYears": 3,
+        "totalRequiredHours": 120,
+        "annualVerifiableMinimum": 20,
+        "defaultNonVerifiableCap": 60
+      },
+      "validation": {
+        "maxHoursPerEntry": 24,
+        "maxDescriptionLength": 500
+      },
+      "deadlineMonth": 12,
+      "deadlineDay": 15,
+      "notes": [
+        "Rolling 3-year cycle: members must complete 120 hours in any 3 consecutive calendar years.",
+        "Annual minimum: at least 20 verifiable CPD hours each calendar year.",
+        "Non-verifiable cap: maximum 60 hours of non-verifiable CPD per 3-year cycle.",
+        "New members: first-year requirements are pro-rated based on membership start month."
+      ]
+    },
+    "2025": {
+      "version": 2,
+      "effectiveFrom": "2025-01-01",
+      "cycle": {
+        "lengthYears": 3,
+        "totalRequiredHours": 120,
+        "annualVerifiableMinimum": 20,
+        "defaultNonVerifiableCap": 60
+      },
+      "validation": {
+        "maxHoursPerEntry": 24,
+        "maxDescriptionLength": 500
+      },
+      "deadlineMonth": 12,
+      "deadlineDay": 15,
+      "notes": [
+        "Same requirements as 2024. No changes."
+      ]
+    },
+    "2024": {
+      "version": 1,
+      "effectiveFrom": "2024-01-01",
+      "cycle": {
+        "lengthYears": 3,
+        "totalRequiredHours": 120,
+        "annualVerifiableMinimum": 20,
+        "defaultNonVerifiableCap": 60
+      },
+      "validation": {
+        "maxHoursPerEntry": 24,
+        "maxDescriptionLength": 500
+      },
+      "deadlineMonth": 12,
+      "deadlineDay": 15,
+      "notes": [
+        "Standard requirements apply."
+      ]
+    }
+  },
+  "exemptions": {
+    "longTermIllness": {
+      "label": "Long-term Illness",
+      "labelZh": "長期患病",
+      "requiredHoursMultiplier": 0,
+      "description": "Certified medical condition preventing CPD completion."
+    },
+    "retirement": {
+      "label": "Retirement",
+      "labelZh": "退休",
+      "requiredHoursMultiplier": 0,
+      "description": "Fully retired from professional practice."
+    },
+    "nonPractisingExemption": {
+      "label": "Non-Practising Exemption",
+      "labelZh": "非執業減免",
+      "requiredHoursMultiplier": 0,
+      "description": "Special circumstances exemption for non-practising members."
+    }
+  },
+  "crossRecognition": {
+    "acca": {
+      "name": "ACCA",
+      "fullName": "Association of Chartered Certified Accountants",
+      "annualRequired": 40,
+      "cycleLengthYears": 1,
+      "verifiableRequired": 21,
+      "recognitionNote": "HKICPA verifiable CPD generally qualifies toward ACCA verifiable requirements. Ethics-related CPD may be counted under ACCA ethics requirements.",
+      "categories": ["ethics", "technical", "management", "professional-skills"]
+    },
+    "cfa": {
+      "name": "CFA Institute",
+      "fullName": "CFA Institute — Chartered Financial Analyst",
+      "annualRequired": 20,
+      "cycleLengthYears": 1,
+      "verifiableRequired": 0,
+      "recognitionNote": "CFA Institute requires 20 CPD credits/year with no verifiable split. Most HKICPA CPD activities qualify as CFA credits on a 1:1 basis.",
+      "categories": ["technical", "management"]
+    },
+    "tihk": {
+      "name": "TIHK",
+      "fullName": "Taxation Institute of Hong Kong",
+      "annualRequired": 15,
+      "cycleLengthYears": 1,
+      "verifiableRequired": 0,
+      "recognitionNote": "Tax-related HKICPA verifiable CPD generally qualifies toward TIHK requirements. Management and ethics hours are typically not eligible.",
+      "categories": ["technical"]
+    }
+  }
+}
